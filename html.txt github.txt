@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer>
+        document.getElementById("heading1").innerHTML = "Hello World!";
+    </script>
+</head>
+<body>
+    <h1 id="heading1"></h1>
+    <h3 class="green">This is heading 3</h3>
+    <h1>Hello World!</h1>
+    <p class="green">I'm doing good today. <br>
+This should be the 2nd line.
+I want a lot of spaces.
+</p>
+    <button>Click here</button>
+    <link> 
+</body>
+</html>
+
